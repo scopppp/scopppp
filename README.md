@@ -14,9 +14,7 @@
 
 ### 🏎️ Sobre o piloto
 
-Sou graduando em **Inteligência Artificial** pela **Universidade Federal de Jataí (UFJ)**. Antes da tecnologia, rodei na pista do **marketing digital para o setor automotivo** — gerenciei **mais de R$ 400 mil** em mídia paga e ajudei a gerar **mais de 10 mil leads** para montadoras e grupos de concessionárias.
-
-Hoje coloco esse motor para rodar com dados: estudo **Python, SQL e Machine Learning** e atuo na **área de banco de dados** de um projeto acadêmico com **Supabase** e um **chatbot com IA**.
+Sou graduando em **Inteligência Artificial** pela **Universidade Federal de Jataí (UFJ)**. Estudo **Python, SQL e Machine Learning** e atuo na **área de banco de dados** de um projeto acadêmico com **Supabase** e um **chatbot com IA**.
 
 > Proativo, autodidata e movido a resolução de problemas. Ainda no nível básico, mas com o pé no acelerador. 🏁
 
@@ -48,27 +46,6 @@ Hoje coloco esse motor para rodar com dados: estudo **Python, SQL e Machine Lear
 | 🤖 **Inteligência Artificial** | Fundamentos de IA · Machine Learning (básico) |
 | 🧮 **Computação** | Estruturas de Dados · Cálculo |
 | 🌎 **Idiomas** | Português (nativo) · Inglês (intermediário) |
-| 📊 **Negócios** | Mídia paga · Análise de dados de campanhas · Estratégia digital |
-
-</details>
-
----
-
-### 📈 Telemetria da carreira
-
-<div align="center">
-  <img src="assets/telemetria.svg" width="100%" alt="R$ 400 mil+ em mídia paga gerenciada e 10 mil+ leads gerados" />
-</div>
-
-<details>
-<summary><b>📂 Ficha técnica — Gestor de Marketing Júnior · Exclusive Day (2024)</b></summary>
-<br>
-
-- 🚗 Gestão de campanhas de **mídia paga** para empresas do **setor automotivo**
-- 💰 Gerenciamento de **+R$ 400 mil** em investimentos publicitários
-- 🎯 Campanhas responsáveis pela geração de **+10 mil leads**
-- 🏭 Projetos com **montadoras** e **grandes grupos de concessionárias**
-- 🗺️ Estratégia digital para expandir uma **distribuidora de peças automotivas** para novos estados
 
 </details>
 
@@ -77,7 +54,7 @@ Hoje coloco esse motor para rodar com dados: estudo **Python, SQL e Machine Lear
 ### 🛣️ Trajetória
 
 <div align="center">
-  <img src="assets/pista.svg" width="100%" alt="2024: Gestor de Marketing Jr. · 2026: Bacharelado em IA na UFJ · Agora: banco de dados com SQL e Supabase · Próximo: Dados e IA" />
+  <img src="assets/pista.svg" width="100%" alt="2026: Bacharelado em IA na UFJ · Agora: banco de dados com SQL e Supabase · Próximo: Dados e IA" />
 </div>
 
 ---
